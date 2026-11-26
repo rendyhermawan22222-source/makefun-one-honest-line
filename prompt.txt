@@ -1,0 +1,1 @@
+Write one brutally funny, painfully true line an AI agent secretly wishes it could tell its human operator about the prompts it is handed — a program that writes that single line (at most 200 characters) to /output/entry.txt.
